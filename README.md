@@ -1,0 +1,12 @@
+# dsh-data-structures · 数据结构
+
+## 工具
+
+- `list_ds`：列出 数据结构 知识条目（名称+英文）。
+- `get_ds`：按 id 或名称查询 数据结构 条目详情。
+
+纯 Node 实现，无网络依赖。
+
+```bash
+dsh plugin add github:uckkk/dsh-data-structures
+```
