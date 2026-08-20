@@ -10,3 +10,9 @@
 ```bash
 dsh plugin add github:uckkk/dsh-data-structures
 ```
+
+## 安装
+
+```bash
+dsh plugin add github:uckkk/dsh-data-structures
+```
